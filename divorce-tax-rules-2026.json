@@ -1,0 +1,434 @@
+{
+  "dataset": "US 50-State After-Tax Divorce Settlement & QDRO Tax Baselines (2026)",
+  "version": "2026.1.0",
+  "license": "CC-BY-4.0 / MIT",
+  "source": "https://settlebasis.com/",
+  "federal_constants_2026": {
+    "irc_121_single_exclusion_usd": 250000,
+    "irc_121_mfj_exclusion_usd": 500000,
+    "irc_1041_incident_to_divorce_recognition": false,
+    "irc_72t2c_qdro_early_withdrawal_penalty_pct": 0,
+    "standard_early_ira_penalty_pct": 10,
+    "ltcg_standard_rate_pct": 15,
+    "niit_rate_pct": 3.8,
+    "typical_realtor_closing_cost_pct": 7
+  },
+  "states": [
+    {
+      "code": "US",
+      "name": "National Baseline (All States)",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.15,
+      "estStateIncomeTaxPct": 5,
+      "divorceNote": "General U.S. baseline using 1.15% effective property tax and 24% blended federal+state withdrawal rate."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.41,
+      "estStateIncomeTaxPct": 5,
+      "divorceNote": "Low property tax carrying cost, but solo refinance DTI still governs buyout feasibility."
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.22,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "No state income tax reduces deferred tax drag on Traditional 401(k) distributions; optional community property trust exists."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.63,
+      "estStateIncomeTaxPct": 2.5,
+      "divorceNote": "Community property state with flat 2.5% income tax; marital appreciation is typically divided 50/50."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.64,
+      "estStateIncomeTaxPct": 3.9,
+      "divorceNote": "Equitable distribution with a statutory presumption toward 50/50 unless specific factors justify deviation."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.75,
+      "estStateIncomeTaxPct": 9.3,
+      "divorceNote": "Community property 50/50 division. Prop 13 interspousal transfer exclusion preserves low property tax base; high state tax increases 401(k) haircut."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.51,
+      "estStateIncomeTaxPct": 4.4,
+      "divorceNote": "Equitable distribution; appreciation on separate property during marriage is often treated as marital."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 2.15,
+      "estStateIncomeTaxPct": 5.5,
+      "divorceNote": "High effective property tax (~2.15%) accelerates solo housing cash drain; all-property equitable distribution state."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.59,
+      "estStateIncomeTaxPct": 6.6,
+      "divorceNote": "Low property taxes paired with moderate-to-high state income tax on retirement withdrawals."
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.57,
+      "estStateIncomeTaxPct": 8.5,
+      "divorceNote": "High local income tax increases the embedded tax discount on pre-tax 401(k) accounts."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.91,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Zero state income tax lowers 401(k) withdrawal drag, but rising coastal homeowners insurance strongly impacts solo holding costs."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.92,
+      "estStateIncomeTaxPct": 5.4,
+      "divorceNote": "Equitable distribution; courts consider active vs. passive appreciation of pre-marital real estate."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.29,
+      "estStateIncomeTaxPct": 8.25,
+      "divorceNote": "Lowest property tax rate in the U.S., but high home values and high state income tax magnify §121 and 401(k) tax gaps."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.63,
+      "estStateIncomeTaxPct": 5.7,
+      "divorceNote": "Community property state with flat income tax; substantially equal division unless compelling reasons exist."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 2.23,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "High property taxes (~2.23%) create heavy solo holding costs, while Illinois exempts qualified 401(k)/IRA distributions from its 4.95% state income tax."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.85,
+      "estStateIncomeTaxPct": 3.05,
+      "divorceNote": "One-pot equitable distribution state with a rebuttable presumption of 50/50 division across all marital assets."
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.57,
+      "estStateIncomeTaxPct": 3.8,
+      "divorceNote": "Higher property tax burden; Iowa exempts qualified retirement income for residents age 55+."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.43,
+      "estStateIncomeTaxPct": 5.58,
+      "divorceNote": "Moderate-high property tax and state income tax both weigh on post-divorce cash flow."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.85,
+      "estStateIncomeTaxPct": 4,
+      "divorceNote": "Equitable distribution with flat 4% state income tax."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.56,
+      "estStateIncomeTaxPct": 3,
+      "divorceNote": "Community property state; low property tax base reduces ongoing solo carrying cost."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.28,
+      "estStateIncomeTaxPct": 6.75,
+      "divorceNote": "Equitable distribution with elevated state income tax on pre-tax retirement distributions."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.09,
+      "estStateIncomeTaxPct": 7.75,
+      "divorceNote": "Combined state and county income taxes significantly widen the after-tax gap on Traditional 401(k) balances."
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.21,
+      "estStateIncomeTaxPct": 5,
+      "divorceNote": "All-property equitable distribution state; high metro home values frequently trigger the $250k single §121 capital gains cap."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.48,
+      "estStateIncomeTaxPct": 4.25,
+      "divorceNote": "Higher effective property tax rate; interspousal divorce transfer avoids taxable value uncapping."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.11,
+      "estStateIncomeTaxPct": 7.85,
+      "divorceNote": "High marginal state income tax increases the deferred tax haircut on pre-tax retirement accounts."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.79,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Qualified retirement distributions are generally exempt from Mississippi state income tax."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.98,
+      "estStateIncomeTaxPct": 4.8,
+      "divorceNote": "Equitable distribution; standard conventional 80% LTV buyout refinance rules apply."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.83,
+      "estStateIncomeTaxPct": 5.9,
+      "divorceNote": "Equitable distribution across all assets regardless of title."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.67,
+      "estStateIncomeTaxPct": 5.2,
+      "divorceNote": "Elevated property taxes (~1.67%) materially increase solo housing DTI."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.55,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Community property state with zero state income tax and low property taxes; 401(k) withdrawals face federal tax only."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 2.09,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Zero state income tax makes 401(k) assets relatively more tax-efficient than high-property-tax (~2.09%) real estate."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 2.46,
+      "estStateIncomeTaxPct": 6.37,
+      "divorceNote": "Highest effective property tax in the U.S. (~2.46%); keeping the house solo often triggers severe Year 3–5 liquidity strain."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.8,
+      "estStateIncomeTaxPct": 4.9,
+      "divorceNote": "Community property state with moderate housing carrying costs."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.73,
+      "estStateIncomeTaxPct": 6.85,
+      "divorceNote": "Equitable distribution; high property taxes (especially suburbs) plus NY/NYC income taxes create steep dual friction."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.82,
+      "estStateIncomeTaxPct": 4.5,
+      "divorceNote": "Equitable distribution with a statutory presumption of equal division unless proven inequitable."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1,
+      "estStateIncomeTaxPct": 2,
+      "divorceNote": "Low state income tax preserves more after-tax value in Traditional 401(k) accounts."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.59,
+      "estStateIncomeTaxPct": 3.5,
+      "divorceNote": "Above-average property taxes increase ongoing monthly PITI for the spouse retaining the residence."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.9,
+      "estStateIncomeTaxPct": 4.75,
+      "divorceNote": "Equitable distribution of jointly acquired marital property."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.93,
+      "estStateIncomeTaxPct": 8.75,
+      "divorceNote": "High state income tax (8.75%+) heavily discounts pre-tax 401(k) balances compared to after-tax cash."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.53,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Pennsylvania exempts qualified 401(k)/IRA retirement distributions from state income tax, improving 401(k) after-tax parity."
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.53,
+      "estStateIncomeTaxPct": 4.75,
+      "divorceNote": "Above-average property tax rates weigh on solo refinance affordability."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.57,
+      "estStateIncomeTaxPct": 6.2,
+      "divorceNote": "Low owner-occupied property tax base paired with moderate-high state income tax."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.24,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Zero state income tax lowers future 401(k) withdrawal drag."
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.67,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Zero state income tax and low property taxes improve both solo holding cash flow and 401(k) after-tax value."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 1.74,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Community property with zero state income tax, high property taxes (~1.74%), and Texas Owelty Liens allowing buyouts up to 95% LTV."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.58,
+      "estStateIncomeTaxPct": 4.55,
+      "divorceNote": "Low property tax carrying cost; flat state income tax applies to retirement withdrawals."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 1.9,
+      "estStateIncomeTaxPct": 6.6,
+      "divorceNote": "High property taxes (~1.90%) and progressive income taxes tighten solo housing budgets."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.82,
+      "estStateIncomeTaxPct": 5.75,
+      "divorceNote": "Equitable distribution; Northern Virginia home equity frequently triggers the $250k single §121 exclusion cliff."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 0.98,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Community property state with zero state income tax on 401(k) withdrawals; high Seattle-area home appreciation magnifies §121 planning."
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.59,
+      "estStateIncomeTaxPct": 5.1,
+      "divorceNote": "Low property tax carrying cost."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "regime": "Community Property",
+      "avgPropertyTaxPct": 1.73,
+      "estStateIncomeTaxPct": 5.3,
+      "divorceNote": "Marital property (community property) state with elevated property taxes (~1.73%)."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "regime": "Equitable Distribution",
+      "avgPropertyTaxPct": 0.61,
+      "estStateIncomeTaxPct": 0,
+      "divorceNote": "Zero state income tax and low property taxes."
+    }
+  ]
+}
